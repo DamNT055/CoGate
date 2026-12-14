@@ -233,4 +233,3 @@ and GPU.
 Apache License 2.0 (see `LICENSE` and `NOTICE`). The code builds on the official implementation of
 SemiDFL ([Liu et al., AAAI 2025](https://arxiv.org/abs/2412.13589)), whose generator, neighbor
 pseudo-labeling and baseline we keep, and uses [DPM-Solver](https://github.com/LuChengTHU/dpm-solver).
-# CoGate
