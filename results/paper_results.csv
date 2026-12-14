@@ -1,0 +1,111 @@
+method,task,alpha,label_ratio,seed,variant,block,accuracy,std_across_clients,rounds,gpu
+cogate,mnist,100,0.5,42,full,main,93.645,0.202,500,A100
+cogate,mnist,100,0.5,43,full,main,94.649,0.186,500,A100
+cogate,mnist,100,0.5,44,full,main,93.723,0.076,500,A100
+semidfl,mnist,100,0.5,42,full,main,93.311,0.123,500,RTX 4070/4090
+semidfl,mnist,100,0.5,43,full,main,95.164,0.090,500,RTX 4070/4090
+semidfl,mnist,100,0.5,44,full,main,92.351,0.155,500,A100
+cogate,mnist,100,0.1,42,full,main,89.884,0.048,500,A100
+cogate,mnist,100,0.1,43,full,main,90.522,0.150,500,A100
+cogate,mnist,100,0.1,44,full,main,91.044,0.076,500,A100
+semidfl,mnist,100,0.1,42,full,main,84.106,0.092,500,RTX 4070/4090
+semidfl,mnist,100,0.1,43,full,main,86.773,0.159,500,RTX 4070/4090
+semidfl,mnist,100,0.1,44,full,main,91.953,0.169,500,A100
+cogate,mnist,0.1,0.5,42,full,main,90.412,0.459,500,A100
+cogate,mnist,0.1,0.5,43,full,main,89.242,0.527,500,A100
+cogate,mnist,0.1,0.5,44,full,main,88.406,0.488,500,A100
+semidfl,mnist,0.1,0.5,42,full,main,87.133,0.262,500,RTX 4070/4090
+semidfl,mnist,0.1,0.5,43,full,main,85.823,0.307,500,RTX 4070/4090
+semidfl,mnist,0.1,0.5,44,full,main,86.628,0.303,500,A100
+cogate,mnist,0.1,0.1,42,full,main,84.849,0.702,500,A100
+cogate,mnist,0.1,0.1,43,full,main,87.529,0.658,500,A100
+cogate,mnist,0.1,0.1,44,full,main,87.182,0.564,500,A100
+semidfl,mnist,0.1,0.1,42,full,main,80.330,0.485,500,RTX 4070/4090
+semidfl,mnist,0.1,0.1,43,full,main,79.757,0.897,500,RTX 4070/4090
+semidfl,mnist,0.1,0.1,44,full,main,76.648,1.128,500,A100
+cogate,fashion,100,0.5,42,full,main,77.013,0.133,500,A100
+cogate,fashion,100,0.5,43,full,main,77.500,0.126,500,A100
+cogate,fashion,100,0.5,44,full,main,77.062,0.110,500,A100
+semidfl,fashion,100,0.5,42,full,main,76.769,0.242,500,RTX 4070/4090
+semidfl,fashion,100,0.5,43,full,main,77.228,0.127,500,RTX 4070/4090
+semidfl,fashion,100,0.5,44,full,main,76.460,0.179,500,A100
+cogate,fashion,100,0.1,42,full,main,59.473,0.264,500,A100
+cogate,fashion,100,0.1,43,full,main,59.341,0.298,500,A100
+cogate,fashion,100,0.1,44,full,main,60.501,0.223,500,A100
+semidfl,fashion,100,0.1,42,full,main,56.501,0.162,500,RTX 4070/4090
+semidfl,fashion,100,0.1,43,full,main,58.836,0.136,500,RTX 4070/4090
+semidfl,fashion,100,0.1,44,full,main,58.332,0.290,500,A100
+cogate,fashion,0.1,0.5,42,full,main,74.396,0.567,500,A100
+cogate,fashion,0.1,0.5,43,full,main,73.752,0.348,500,A100
+cogate,fashion,0.1,0.5,44,full,main,72.560,0.526,500,A100
+semidfl,fashion,0.1,0.5,42,full,main,70.595,1.072,500,RTX 4070/4090
+semidfl,fashion,0.1,0.5,43,full,main,69.277,1.051,500,RTX 4070/4090
+semidfl,fashion,0.1,0.5,44,full,main,69.542,0.976,500,A100
+cogate,fashion,0.1,0.1,42,full,main,66.864,0.677,500,A100
+cogate,fashion,0.1,0.1,43,full,main,67.452,0.705,500,A100
+cogate,fashion,0.1,0.1,44,full,main,66.537,0.878,500,A100
+semidfl,fashion,0.1,0.1,42,full,main,53.343,0.308,500,RTX 4070/4090
+semidfl,fashion,0.1,0.1,43,full,main,54.612,0.281,500,RTX 4070/4090
+semidfl,fashion,0.1,0.1,44,full,main,55.431,0.502,500,A100
+cogate,cifar10,100,5,42,full,main,69.287,0.183,500,A100
+cogate,cifar10,100,5,43,full,main,67.954,0.220,500,A100
+cogate,cifar10,100,5,44,full,main,68.256,0.264,500,A100
+semidfl,cifar10,100,5,42,full,main,68.109,0.195,500,RTX 4070/4090
+semidfl,cifar10,100,5,43,full,main,69.185,0.283,500,RTX 4070/4090
+semidfl,cifar10,100,5,44,full,main,68.195,0.245,500,A100
+cogate,cifar10,100,1,42,full,main,56.009,0.167,500,A100
+cogate,cifar10,100,1,43,full,main,54.789,0.111,500,A100
+cogate,cifar10,100,1,44,full,main,56.108,0.108,500,A100
+semidfl,cifar10,100,1,42,full,main,48.094,0.176,500,RTX 4070/4090
+semidfl,cifar10,100,1,43,full,main,51.409,0.185,500,RTX 4070/4090
+semidfl,cifar10,100,1,44,full,main,49.532,0.200,500,A100
+cogate,cifar10,0.1,5,42,full,main,61.458,0.841,500,A100
+cogate,cifar10,0.1,5,43,full,main,60.204,1.052,500,A100
+cogate,cifar10,0.1,5,44,full,main,62.001,0.957,500,A100
+semidfl,cifar10,0.1,5,42,full,main,54.174,0.621,500,RTX 4070/4090
+semidfl,cifar10,0.1,5,43,full,main,50.959,0.695,500,RTX 4070/4090
+semidfl,cifar10,0.1,5,44,full,main,52.601,0.798,500,A100
+cogate,cifar10,0.1,1,42,full,main,51.373,0.522,500,A100
+cogate,cifar10,0.1,1,43,full,main,51.020,0.674,500,A100
+cogate,cifar10,0.1,1,44,full,main,51.338,0.545,500,A100
+semidfl,cifar10,0.1,1,42,full,main,38.376,0.683,500,RTX 4070/4090
+semidfl,cifar10,0.1,1,43,full,main,37.725,0.592,500,RTX 4070/4090
+semidfl,cifar10,0.1,1,44,full,main,41.367,0.379,500,A100
+cogate,mnist,0.1,0.1,42,noteach,ablations,85.260,0.723,500,A100
+cogate,mnist,0.1,0.1,42,pooled,ablations,83.067,0.231,500,A100
+cogate,mnist,0.1,0.1,43,noteach,ablations,87.671,0.476,500,A100
+cogate,mnist,0.1,0.1,43,pooled,ablations,82.371,0.364,500,A100
+cogate,mnist,0.1,0.1,44,noteach,ablations,85.958,0.520,500,A100
+cogate,mnist,0.1,0.1,44,pooled,ablations,84.129,0.322,500,A100
+cogate,fashion,0.1,0.1,42,noteach,ablations,59.158,0.778,500,A100
+cogate,fashion,0.1,0.1,42,pooled,ablations,61.056,0.920,500,A100
+cogate,fashion,0.1,0.1,42,vote50,ablations,65.577,0.620,500,A100
+cogate,fashion,0.1,0.1,42,nosgm,ablations,66.764,0.749,500,A100
+cogate,fashion,0.1,0.1,43,noteach,ablations,59.975,0.745,500,A100
+cogate,fashion,0.1,0.1,43,pooled,ablations,59.522,0.590,500,A100
+cogate,fashion,0.1,0.1,43,vote50,ablations,68.693,0.754,500,A100
+cogate,fashion,0.1,0.1,43,nosgm,ablations,57.015,0.847,500,A100
+cogate,fashion,0.1,0.1,44,nosgm,ablations,58.089,0.695,500,A100
+cogate,fashion,0.1,0.1,44,noteach,ablations,58.136,0.830,500,A100
+cogate,fashion,0.1,0.1,44,pooled,ablations,59.170,0.703,500,A100
+cogate,fashion,0.1,0.1,44,vote50,ablations,68.011,0.640,500,A100
+cogate,cifar10,0.1,1,42,noteach,ablations,50.891,0.512,500,A100
+cogate,cifar10,0.1,1,42,pooled,ablations,46.554,0.357,500,A100
+cogate,cifar10,0.1,1,43,noteach,ablations,52.249,0.569,500,A100
+cogate,cifar10,0.1,1,43,pooled,ablations,46.615,0.526,500,A100
+cogate,cifar10,0.1,1,44,noteach,ablations,51.305,0.531,500,A100
+cogate,cifar10,0.1,1,44,pooled,ablations,45.993,0.527,500,A100
+cogate,fashion,100,0.1,42,kd,distillation,60.901,0.174,500,A100
+cogate,fashion,100,0.1,43,kd,distillation,60.930,0.324,500,A100
+cogate,fashion,0.1,0.1,42,lamf0,fdla-base,68.807,0.974,500,A100
+cogate,mnist,0.1,0.1,42,topo3,topologies,86.678,0.545,500,A100
+semidfl,mnist,0.1,0.1,42,topo3,topologies,68.887,0.462,500,A100
+cogate,fashion,0.1,0.1,42,topo4,topologies,63.980,3.032,500,A100
+semidfl,fashion,0.1,0.1,42,topo4,topologies,57.793,0.638,500,A100
+cogate,cifar10,0.1,1,42,topo5,topologies,41.872,3.064,500,A100
+semidfl,cifar10,0.1,1,42,topo5,topologies,40.979,1.678,500,A100
+cogate,cifar10,0.1,5,43,diag,diagnostics,60.662,0.983,500,A100
+semidfl,cifar10,0.1,5,43,diag,diagnostics,54.242,0.565,500,A100
+cogate,fashion,0.1,0.1,42,cost,cost,,,50,A100
+cogate,cifar10,0.1,5,42,cost,cost,,,50,A100
+semidfl,cifar10,0.1,5,42,cost,cost,,,50,A100
